@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Student Registration</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6f9;
+            margin: 0;
+            padding: 30px;
+        }
+
+        .container {
+            max-width: 650px;
+            margin: auto;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 2px 12px #ddd;
+        }
+
+        h1 {
+            text-align: center;
+            color: #2563eb;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            box-sizing: border-box;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        button {
+            padding: 11px 18px;
+            background: #2563eb;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #1d4ed8;
+        }
+
+        .delete-btn {
+            background: #dc2626;
+        }
+
+        .delete-btn:hover {
+            background: #b91c1c;
+        }
+
+        .student {
+            padding: 12px;
+            border: 1px solid #ddd;
+            margin-top: 12px;
+            border-radius: 6px;
+        }
+
+        #message {
+            margin-top: 12px;
+            font-weight: bold;
+        }
+    </style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Student Registration</h1>
+
+    <form id="studentForm">
+
+        <input
+                type="text"
+                id="name"
+                placeholder="Enter Student Name"
+                required>
+
+        <input
+                type="email"
+                id="email"
+                placeholder="Enter Email"
+                required>
+
+        <select id="course" required>
+            <option value="">Select Course</option>
+            <option value="Java">Java</option>
+            <option value="Python">Python</option>
+            <option value="React">React</option>
+            <option value="Spring Boot">Spring Boot</option>
+        </select>
+
+        <button type="submit">Register Student</button>
+
+    </form>
+
+    <p id="message"></p>
+
+    <hr>
+
+    <h2>Registered Students</h2>
+
+    <div id="studentList"></div>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
